@@ -145,7 +145,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">3</span>
+        <span class="site-state-item-count">4</span>
         <span class="site-state-item-name">标签</span></a>
       </div>
   </nav>
@@ -199,9 +199,15 @@
         <i class="far fa-calendar"></i>
       </span>
       <span class="post-meta-item-text">发表于</span>
-      
 
-      <time title="创建时间：2026-12-20 19:58:50 / 修改时间：23:19:49" itemprop="dateCreated datePublished" datetime="2026-12-20T19:58:50+08:00">2026-12-20</time>
+      <time title="创建时间：2026-12-20 19:58:50" itemprop="dateCreated datePublished" datetime="2026-12-20T19:58:50+08:00">2026-12-20</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-12-22 22:36:02" itemprop="dateModified" datetime="2026-12-22T22:36:02+08:00">2026-12-22</time>
     </span>
 
   
@@ -215,9 +221,9 @@
     
     <div class="post-body" itemprop="articleBody">
           <p><del>先丢进随波逐流看了再说</del></p>
-<h1 id="jpg"><a href="#jpg" class="headerlink" title="jpg"></a>jpg</h1><ul>
+<h1 id="jpg-jpeg"><a href="#jpg-jpeg" class="headerlink" title="jpg | jpeg"></a>jpg | jpeg</h1><ul>
 <li>查看属性，看详细信息或者是exif元数据</li>
-<li>丢进010看一下，可能藏在文件尾了</li>
+<li>丢进010看一下，可能藏在文件尾了，此处可以查找flag  or  strings一下（<em>strings -a “.jpg” | grep -i “flag”</em>)</li>
 <li>一般来说，jpg里面大概率会藏着有其他的文件，binwalk一下</li>
 </ul>
 <h1 id="png"><a href="#png" class="headerlink" title="png"></a>png</h1><ul>
@@ -396,7 +402,7 @@
         <i class="far fa-calendar-check"></i>
       </span>
       <span class="post-meta-item-text">更新于</span>
-      <time title="修改时间：2026-12-20 19:08:31" itemprop="dateModified" datetime="2026-12-20T19:08:31+08:00">2026-12-20</time>
+      <time title="修改时间：2026-12-23 13:44:10" itemprop="dateModified" datetime="2026-12-23T13:44:10+08:00">2026-12-23</time>
     </span>
     <span class="post-meta-item">
       <span class="post-meta-item-icon">
@@ -486,6 +492,11 @@
 <p><img src="/images/image-20261220185130300.png" alt="image-20261220185130300"></p>
 <p>然后寻找password</p>
 <p><img src="/images/image-20261220185247790.png" alt="image-20261220185247790"></p>
+<h1 id="voip"><a href="#voip" class="headerlink" title="voip"></a>voip</h1><p>在ctf2上碰到的一道题，<del>涨姿势了</del></p>
+<p><img src="/images/image-20261223134101000.png" alt="image-20261223134101000"></p>
+<p>选择voip通话，</p>
+<p><img src="/images/image-20261223134156708.png" alt="image-20261223134156708"></p>
+<p>然后就可以播放，<del>进行英语听力测试</del>听出flag{9001IVR}</p>
 
       
     </div>
@@ -512,7 +523,7 @@
   
 
   <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
-    <link itemprop="mainEntityOfPage" href="https://lnx136.github.io/2026/12/13/%E6%96%87%E4%BB%B6%E9%AD%94%E6%95%B0/">
+    <link itemprop="mainEntityOfPage" href="https://lnx136.github.io/2026/12/13/%E7%BC%96%E7%A0%81/">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
       <meta itemprop="image" content="/images/avatar.jpg">
@@ -530,7 +541,7 @@
     </span>
       <header class="post-header">
         <h2 class="post-title" itemprop="name headline">
-          <a href="/2026/12/13/%E6%96%87%E4%BB%B6%E9%AD%94%E6%95%B0/" class="post-title-link" itemprop="url">文件魔数</a>
+          <a href="/2026/12/13/%E7%BC%96%E7%A0%81/" class="post-title-link" itemprop="url">文件魔数</a>
         </h2>
 
         <div class="post-meta-container">
@@ -543,6 +554,13 @@
 
       <time title="创建时间：2026-12-13 15:15:47" itemprop="dateCreated datePublished" datetime="2026-12-13T15:15:47+08:00">2026-12-13</time>
     </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-12-24 13:08:37" itemprop="dateModified" datetime="2026-12-24T13:08:37+08:00">2026-12-24</time>
+    </span>
 
   
 </div>
@@ -554,7 +572,8 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          
+          <h1 id="base家族"><a href="#base家族" class="headerlink" title="base家族"></a>base家族</h1><p>提一下就是碰见像emoji这种，考虑base100、base1024、base256</p>
+<h1 id="盲文"><a href="#盲文" class="headerlink" title="盲文"></a>盲文</h1><h1 id="摩斯"><a href="#摩斯" class="headerlink" title="摩斯"></a>摩斯</h1>
       
     </div>
 

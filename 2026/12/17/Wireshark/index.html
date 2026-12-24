@@ -30,8 +30,10 @@
 <meta property="og:image" content="https://lnx136.github.io/images/image-20261220184905859.png">
 <meta property="og:image" content="https://lnx136.github.io/images/image-20261220185130300.png">
 <meta property="og:image" content="https://lnx136.github.io/images/image-20261220185247790.png">
+<meta property="og:image" content="https://lnx136.github.io/images/image-20261223134101000.png">
+<meta property="og:image" content="https://lnx136.github.io/images/image-20261223134156708.png">
 <meta property="article:published_time" content="2026-12-17T15:01:31.000Z">
-<meta property="article:modified_time" content="2026-12-20T11:08:31.206Z">
+<meta property="article:modified_time" content="2026-12-23T05:44:10.511Z">
 <meta property="article:author" content="lnx">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://lnx136.github.io/images/image-20261220184905859.png">
@@ -126,7 +128,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%89%BE%EF%BC%88%E7%AE%A1%E7%90%86%E5%91%98%EF%BC%89%E5%AF%86%E7%A0%81"><span class="nav-number">1.</span> <span class="nav-text">找（管理员）密码</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%F0%9F%94%93-%E6%83%85%E5%86%B5%E4%B8%80%EF%BC%9A%E6%9F%A5%E7%9C%8B%E6%98%8E%E6%96%87%E5%8D%8F%E8%AE%AE%E4%B8%AD%E7%9A%84%E5%AF%86%E7%A0%81"><span class="nav-number">1.1.</span> <span class="nav-text">🔓 情况一：查看明文协议中的密码</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#1-HTTP%E5%8D%8F%E8%AE%AE%EF%BC%88%E7%BD%91%E9%A1%B5%E7%99%BB%E5%BD%95%EF%BC%89"><span class="nav-number">1.1.1.</span> <span class="nav-text">1. HTTP协议（网页登录）</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#2-FTP%E5%8D%8F%E8%AE%AE"><span class="nav-number">1.1.2.</span> <span class="nav-text">2. FTP协议</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#3-Telnet%E5%8D%8F%E8%AE%AE"><span class="nav-number">1.1.3.</span> <span class="nav-text">3. Telnet协议</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#4-POP3%E5%8D%8F%E8%AE%AE%EF%BC%88%E9%82%AE%E4%BB%B6%E6%94%B6%E5%8F%96%EF%BC%89"><span class="nav-number">1.1.4.</span> <span class="nav-text">4. POP3协议（邮件收取）</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%F0%9F%94%90-%E6%83%85%E5%86%B5%E4%BA%8C%EF%BC%9A%E8%A7%A3%E5%AF%86HTTPS%E6%B5%81%E9%87%8F%E4%BB%A5%E6%9F%A5%E7%9C%8B%E5%AF%86%E7%A0%81"><span class="nav-number">1.2.</span> <span class="nav-text">🔐 情况二：解密HTTPS流量以查看密码</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E6%96%B9%E6%B3%95A%EF%BC%9A%E4%BD%BF%E7%94%A8SSLKEYLOGFILE%EF%BC%88%E6%8E%A8%E8%8D%90%EF%BC%8C%E9%80%82%E7%94%A8%E4%BA%8EChrome-Firefox%EF%BC%89"><span class="nav-number">1.2.1.</span> <span class="nav-text">方法A：使用SSLKEYLOGFILE（推荐，适用于Chrome&#x2F;Firefox）</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E6%96%B9%E6%B3%95B%EF%BC%9A%E4%BD%BF%E7%94%A8%E6%9C%8D%E5%8A%A1%E5%99%A8RSA%E7%A7%81%E9%92%A5%EF%BC%88%E9%9C%80%E8%A6%81%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%9D%83%E9%99%90%EF%BC%89"><span class="nav-number">1.2.2.</span> <span class="nav-text">方法B：使用服务器RSA私钥（需要服务器权限）</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%F0%9F%92%8E-%E6%80%BB%E7%BB%93"><span class="nav-number">1.3.</span> <span class="nav-text">💎 总结</span></a></li></ol></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%89%BE%EF%BC%88%E7%AE%A1%E7%90%86%E5%91%98%EF%BC%89%E5%AF%86%E7%A0%81"><span class="nav-number">1.</span> <span class="nav-text">找（管理员）密码</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%F0%9F%94%93-%E6%83%85%E5%86%B5%E4%B8%80%EF%BC%9A%E6%9F%A5%E7%9C%8B%E6%98%8E%E6%96%87%E5%8D%8F%E8%AE%AE%E4%B8%AD%E7%9A%84%E5%AF%86%E7%A0%81"><span class="nav-number">1.1.</span> <span class="nav-text">🔓 情况一：查看明文协议中的密码</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#1-HTTP%E5%8D%8F%E8%AE%AE%EF%BC%88%E7%BD%91%E9%A1%B5%E7%99%BB%E5%BD%95%EF%BC%89"><span class="nav-number">1.1.1.</span> <span class="nav-text">1. HTTP协议（网页登录）</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#2-FTP%E5%8D%8F%E8%AE%AE"><span class="nav-number">1.1.2.</span> <span class="nav-text">2. FTP协议</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#3-Telnet%E5%8D%8F%E8%AE%AE"><span class="nav-number">1.1.3.</span> <span class="nav-text">3. Telnet协议</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#4-POP3%E5%8D%8F%E8%AE%AE%EF%BC%88%E9%82%AE%E4%BB%B6%E6%94%B6%E5%8F%96%EF%BC%89"><span class="nav-number">1.1.4.</span> <span class="nav-text">4. POP3协议（邮件收取）</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%F0%9F%94%90-%E6%83%85%E5%86%B5%E4%BA%8C%EF%BC%9A%E8%A7%A3%E5%AF%86HTTPS%E6%B5%81%E9%87%8F%E4%BB%A5%E6%9F%A5%E7%9C%8B%E5%AF%86%E7%A0%81"><span class="nav-number">1.2.</span> <span class="nav-text">🔐 情况二：解密HTTPS流量以查看密码</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E6%96%B9%E6%B3%95A%EF%BC%9A%E4%BD%BF%E7%94%A8SSLKEYLOGFILE%EF%BC%88%E6%8E%A8%E8%8D%90%EF%BC%8C%E9%80%82%E7%94%A8%E4%BA%8EChrome-Firefox%EF%BC%89"><span class="nav-number">1.2.1.</span> <span class="nav-text">方法A：使用SSLKEYLOGFILE（推荐，适用于Chrome&#x2F;Firefox）</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E6%96%B9%E6%B3%95B%EF%BC%9A%E4%BD%BF%E7%94%A8%E6%9C%8D%E5%8A%A1%E5%99%A8RSA%E7%A7%81%E9%92%A5%EF%BC%88%E9%9C%80%E8%A6%81%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%9D%83%E9%99%90%EF%BC%89"><span class="nav-number">1.2.2.</span> <span class="nav-text">方法B：使用服务器RSA私钥（需要服务器权限）</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%F0%9F%92%8E-%E6%80%BB%E7%BB%93"><span class="nav-number">1.3.</span> <span class="nav-text">💎 总结</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#voip"><span class="nav-number">2.</span> <span class="nav-text">voip</span></a></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -152,7 +154,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">3</span>
+        <span class="site-state-item-count">4</span>
         <span class="site-state-item-name">标签</span></a>
       </div>
   </nav>
@@ -215,7 +217,7 @@
         <i class="far fa-calendar-check"></i>
       </span>
       <span class="post-meta-item-text">更新于</span>
-      <time title="修改时间：2026-12-20 19:08:31" itemprop="dateModified" datetime="2026-12-20T19:08:31+08:00">2026-12-20</time>
+      <time title="修改时间：2026-12-23 13:44:10" itemprop="dateModified" datetime="2026-12-23T13:44:10+08:00">2026-12-23</time>
     </span>
     <span class="post-meta-item">
       <span class="post-meta-item-icon">
@@ -304,6 +306,11 @@
 <p><img src="/images/image-20261220185130300.png" alt="image-20261220185130300"></p>
 <p>然后寻找password</p>
 <p><img src="/images/image-20261220185247790.png" alt="image-20261220185247790"></p>
+<h1 id="voip"><a href="#voip" class="headerlink" title="voip"></a>voip</h1><p>在ctf2上碰到的一道题，<del>涨姿势了</del></p>
+<p><img src="/images/image-20261223134101000.png" alt="image-20261223134101000"></p>
+<p>选择voip通话，</p>
+<p><img src="/images/image-20261223134156708.png" alt="image-20261223134156708"></p>
+<p>然后就可以播放，<del>进行英语听力测试</del>听出flag{9001IVR}</p>
 
     </div>
 
@@ -317,7 +324,7 @@
 
           <div class="post-nav">
             <div class="post-nav-item">
-                <a href="/2026/12/13/%E6%96%87%E4%BB%B6%E9%AD%94%E6%95%B0/" rel="prev" title="文件魔数">
+                <a href="/2026/12/13/%E7%BC%96%E7%A0%81/" rel="prev" title="文件魔数">
                   <i class="fa fa-angle-left"></i> 文件魔数
                 </a>
             </div>
